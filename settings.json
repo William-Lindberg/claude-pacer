@@ -1,0 +1,7 @@
+{
+  "headStartPercent": 8,
+  "finishAtPercent": 97,
+  "longestWaitMinutes": 4,
+  "longestWaitWhenFarAheadMinutes": 15,
+  "farAheadPoints": 10
+}
